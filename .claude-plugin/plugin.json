@@ -1,0 +1,46 @@
+{
+  "name": "mamba-linkedin-jobs-feed",
+  "displayName": "LinkedIn Jobs Feed",
+  "version": "1.0.2",
+  "description": "MCP server for LinkedIn Jobs Feed. Search LinkedIn jobs by keyword and location and get one row per job with the employer website domain, description, seniority, and applicants. No login. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/linkedin-jobs-feed",
+  "repository": "https://github.com/mambalabsdev/mcp-linkedin-jobs-feed",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "linkedin-jobs",
+    "jobs",
+    "job-search",
+    "hiring-signals"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/linkedin-jobs-feed",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-linkedin-jobs-feed/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-linkedin-jobs-feed": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-linkedin-jobs-feed@1.0.2"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
