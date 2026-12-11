@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs LinkedIn Jobs Feed actor on Apify. Give it job searches and locations. It returns one row per job from LinkedIn's public job search, with the employer's own website domain attached.
 
+![LinkedIn Jobs Feed output sample](docs/screenshots/linkedin-jobs-feed.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
