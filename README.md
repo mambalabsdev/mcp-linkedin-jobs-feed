@@ -23,6 +23,7 @@ An MCP server for the Mamba Labs LinkedIn Jobs Feed actor on Apify. Give it job 
 - **Employer domain**: a company name autocomplete, then a web search, once per employer and cached; returned only when the domain clearly matches the company name (`domain_status` `resolved`), otherwise empty and labeled.
 - **Rows**: one `job` row per job with the posting details, and one free `search` row per search and location with `jobs_found` and `jobs_returned`.
 - **Filters and schedules**: posted within, workplace type, experience level, job type, excluded companies, and `only_new` with a `state_key`.
+- **Added 2026-12-11**: each posting also carries `apply_type`, `applicants_min`, and `tools_mentioned`, the tools the description names.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
